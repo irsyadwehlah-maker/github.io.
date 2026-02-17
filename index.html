@@ -129,6 +129,162 @@ untuk tes jaringan pakai CMD buka CMD (windows + R , ketik CMD) lalu gunakan per
 &gt; Checking port 443 ... OPEN
 </div>
 
+    <title>IP Address Kelas A - E</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #0077cc;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .container {
+            width: 90%;
+            margin: auto;
+            padding: 20px;
+        }
+
+        .card {
+            background-color: white;
+            padding: 15px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: #0077cc;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        table, th, td {
+            border: 1px solid #ddd;
+        }
+
+        th, td {
+            padding: 10px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #0077cc;
+            color: white;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background-color: #0077cc;
+            color: white;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>IP Address Kelas A sampai E</h1>
+</header>
+
+<div class="container">
+
+    <div class="card">
+        <h2>Kelas A</h2>
+        <p><b>Range:</b> 1.0.0.0 – 126.255.255.255</p>
+        <p><b>Subnet Mask:</b> 255.0.0.0 (/8)</p>
+        <p><b>Kegunaan:</b> Jaringan besar</p>
+    </div>
+
+    <div class="card">
+        <h2>Kelas B</h2>
+        <p><b>Range:</b> 128.0.0.0 – 191.255.255.255</p>
+        <p><b>Subnet Mask:</b> 255.255.0.0 (/16)</p>
+        <p><b>Kegunaan:</b> Jaringan menengah</p>
+    </div>
+
+    <div class="card">
+        <h2>Kelas C</h2>
+        <p><b>Range:</b> 192.0.0.0 – 223.255.255.255</p>
+        <p><b>Subnet Mask:</b> 255.255.255.0 (/24)</p>
+        <p><b>Kegunaan:</b> Jaringan kecil</p>
+    </div>
+
+    <div class="card">
+        <h2>Kelas D</h2>
+        <p><b>Range:</b> 224.0.0.0 – 239.255.255.255</p>
+        <p><b>Kegunaan:</b> Multicast</p>
+    </div>
+
+    <div class="card">
+        <h2>Kelas E</h2>
+        <p><b>Range:</b> 240.0.0.0 – 255.255.255.255</p>
+        <p><b>Kegunaan:</b> Eksperimen</p>
+    </div>
+
+    <div class="card">
+        <h2>Ringkasan</h2>
+        <table>
+            <tr>
+                <th>Kelas</th>
+                <th>Range Awal</th>
+                <th>Subnet</th>
+                <th>Kegunaan</th>
+            </tr>
+            <tr>
+                <td>A</td>
+                <td>1 – 126</td>
+                <td>/8</td>
+                <td>Jaringan Besar</td>
+            </tr>
+            <tr>
+                <td>B</td>
+                <td>128 – 191</td>
+                <td>/16</td>
+                <td>Jaringan Menengah</td>
+            </tr>
+            <tr>
+                <td>C</td>
+                <td>192 – 223</td>
+                <td>/24</td>
+                <td>Jaringan Kecil</td>
+            </tr>
+            <tr>
+                <td>D</td>
+                <td>224 – 239</td>
+                <td>-</td>
+                <td>Multicast</td>
+            </tr>
+            <tr>
+                <td>E</td>
+                <td>240 – 255</td>
+                <td>-</td>
+                <td>Eksperimen</td>
+            </tr>
+        </table>
+    </div>
+
+</div>
+
+<footer>
+    &copy; 2026 - Belajar Jaringan Komputer
+</footer>
+
+</body>
+</html>
+
+
 
 <h2>Tabel 20 Alat-Alat Elektronik</h2>
 
@@ -168,7 +324,211 @@ untuk tes jaringan pakai CMD buka CMD (windows + R , ketik CMD) lalu gunakan per
 </table>
 </div>
 
-<br><br>
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Virtualisasi - VirtualBox, VMware, Proxmox</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f6f9;
+        }
+
+        header {
+            background-color: #1e3a8a;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .container {
+            width: 90%;
+            margin: auto;
+            padding: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: black;
+        }
+
+        ul {
+            margin-left: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        table, th, td {
+            border: 1px solid #ccc;
+        }
+
+        th {
+            background-color: #1e3a8a;
+            color: white;
+            padding: 10px;
+        }
+
+        td {
+            padding: 10px;
+            text-align: center;
+        }
+
+        footer {
+            background-color: #1e3a8a;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Teknologi Virtualisasi</h1>
+    <p>VirtualBox, VMware, dan Proxmox</p>
+</header>
+
+<div class="container">
+
+    <div class="card">
+        <h2>1. VirtualBox</h2>
+        <p><strong>Cara Kerja:</strong></p>
+        <ul>
+            <li>Membuat mesin virtual di dalam komputer utama (host).</li>
+            <li>Menggunakan teknologi virtualisasi CPU.</li>
+        </ul>
+
+        <p><strong>Fungsi:</strong></p>
+        <ul>
+            <li>Menjalankan sistem operasi lain.</li>
+            <li>Simulasi jaringan.</li>
+        </ul>
+
+        <p><strong>Manfaat:</strong></p>
+        <ul>
+            <li>Gratis dan mudah digunakan.</li>
+            <li>Cocok untuk belajar.</li>
+        </ul>
+
+        <p><strong>Konfigurasi Dasar:</strong></p>
+        <ul>
+            <li>Install aplikasi.</li>
+            <li>Buat VM baru.</li>
+            <li>Atur RAM, CPU, dan Storage.</li>
+            <li>Masukkan file ISO dan jalankan.</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>2. VMware</h2>
+        <p><strong>Cara Kerja:</strong></p>
+        <ul>
+            <li>Menggunakan hypervisor untuk menjalankan VM.</li>
+            <li>Bisa untuk desktop maupun server.</li>
+        </ul>
+
+        <p><strong>Fungsi:</strong></p>
+        <ul>
+            <li>Virtualisasi server.</li>
+            <li>Testing aplikasi profesional.</li>
+        </ul>
+
+        <p><strong>Manfaat:</strong></p>
+        <ul>
+            <li>Performa stabil.</li>
+            <li>Banyak fitur jaringan.</li>
+        </ul>
+
+        <p><strong>Konfigurasi Dasar:</strong></p>
+        <ul>
+            <li>Install VMware.</li>
+            <li>Create New VM.</li>
+            <li>Atur CPU, RAM, Storage.</li>
+            <li>Konfigurasi network dan jalankan.</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>3. Proxmox</h2>
+        <p><strong>Cara Kerja:</strong></p>
+        <ul>
+            <li>Hypervisor tipe 1 (langsung ke hardware).</li>
+            <li>Dikelola melalui web browser.</li>
+        </ul>
+
+        <p><strong>Fungsi:</strong></p>
+        <ul>
+            <li>Virtualisasi server dan data center.</li>
+            <li>Mengelola banyak VM sekaligus.</li>
+        </ul>
+
+        <p><strong>Manfaat:</strong></p>
+        <ul>
+            <li>Mendukung clustering.</li>
+            <li>Backup dan restore mudah.</li>
+        </ul>
+
+        <p><strong>Konfigurasi Dasar:</strong></p>
+        <ul>
+            <li>Install Proxmox di server.</li>
+            <li>Akses melalui browser (https://IP:8006).</li>
+            <li>Buat VM dan atur resource.</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>Perbandingan</h2>
+        <table>
+            <tr>
+                <th>Fitur</th>
+                <th>VirtualBox</th>
+                <th>VMware</th>
+                <th>Proxmox</th>
+            </tr>
+            <tr>
+                <td>Tipe</td>
+                <td>Desktop</td>
+                <td>Desktop/Server</td>
+                <td>Server</td>
+            </tr>
+            <tr>
+                <td>Harga</td>
+                <td>Gratis</td>
+                <td>Berbayar</td>
+                <td>Gratis (Community)</td>
+            </tr>
+            <tr>
+                <td>Cocok Untuk</td>
+                <td>Belajar</td>
+                <td>Profesional</td>
+                <td>Data Center</td>
+            </tr>
+        </table>
+    </div>
+
+</div>
+
+<footer>
+    &copy; 2026 - Materi Virtualisasi
+</footer>
+
+</body>
+</html>
+
 
 <h2>TABEL PROFESI BIDANG DIGITAL</h2>
 
